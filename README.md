@@ -1,5 +1,10 @@
 # ClariFi
 
+![Latest Release](https://img.shields.io/github/v/release/ashishkr1611/clarifi-releases?style=flat-square&color=16a34a)
+![Downloads](https://img.shields.io/github/downloads/ashishkr1611/clarifi-releases/total?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square)
+![License](https://img.shields.io/badge/License-Proprietary-blue?style=flat-square)
+
 **Your money. Your clarity.**
 
 ClariFi is a modern, privacy-focused personal finance application for Android, designed to help you manage your income, track expenses, plan budgets, and understand your finances — all in one place.
